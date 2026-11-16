@@ -14,6 +14,7 @@ local servers = {
   "pyright",
   "tinymist",
   "vtsls",
+  "wgsl_analyzer",
 }
 
 vim.lsp.enable(servers)

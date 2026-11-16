@@ -23,6 +23,7 @@ local options = {
     "typst",
     "vim",
     "vimdoc",
+    "wgsl",
   },
 }
 
