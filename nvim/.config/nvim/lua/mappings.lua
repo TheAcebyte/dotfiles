@@ -11,6 +11,12 @@ map("n", "K", function()
   }
 end, { desc = "LSP Hover Docs" })
 
+-- LSP mappings
+map("n", "<leader>ds", vim.diagnostic.open_float, { desc = "LSP Show diagnostics" })
+map("n", "<leader>ca", function()
+  require("tiny-code-action").code_action()
+end, { desc = "LSP Show code actions" })
+
 -- DAP mappings
 map("n", "<leader>db", "<cmd>DapToggleBreakpoint<cr>", { desc = "DAP Toggle Breakpoint" })
 map("n", "<leader>dr", "<cmd>DapContinue<cr>", { desc = "DAP Continue/Start" })
